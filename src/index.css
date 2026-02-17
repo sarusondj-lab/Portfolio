@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-[#0a0f0d] text-white;
+}
+
+/* grid background */
+.bg-grid {
+  background-image: 
+    linear-gradient(rgba(34,197,94,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34,197,94,0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+@keyframes borderRun {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.animated-border {
+  position: relative;
+  border-radius: 24px;
+  padding: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #22c55e,
+    transparent
+  );
+  background-size: 200% 200%;
+  animation: borderRun 3s linear infinite;
+}
+
+.animated-border-inner {
+  background: #0f0f0f;
+  border-radius: 22px;
+}
